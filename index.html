@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Endocrine Anatomy & Embryology - Past Papers 2025</title>
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #090d16, #111827);
+            --accent-gradient: linear-gradient(90deg, #3b82f6, #10b981);
+            --bg-color: #0b0f19; /* خلفية داكنة فخمة ومريحة جداً للعين */
+            --card-bg: #111827; /* لون الكروت داكن متناسق */
+            --text-main: #f8fafc; /* نص أبيض ناصع ونقي */
+            --text-sub: #94a3b8; /* نص فرعي رمادي مريح */
+            --success: #10b981;
+            --error: #ef4444;
+            --border-subtle: #1f2937;
+            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
+            --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 20px 40px -5px rgba(0, 0, 0, 0.5);
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            direction: ltr;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* شريط الدعاء العلوي المثبت والمتميز بجماله المتناسق مع الوضع الداكن */
+        .global-prayer-banner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(90deg, #064e3b, #022c22);
+            color: #a7f3d0;
+            text-align: center;
+            padding: 12px 15px;
+            font-size: 15px;
+            font-weight: 700;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            border-bottom: 2px solid #10b981;
+            display: none;
+            direction: rtl;
+        }
+
+        /* شاشة البداية الحماسية */
+        #introScreen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--primary-gradient);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .intro-card {
+            background: rgba(255, 255, 255, 0.03);
+            padding: 45px 35px;
+            border-radius: 24px;
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            max-width: 650px;
+            width: 100%;
+            box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+            animation: scaleUp 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @keyframes scaleUp {
+            from { transform: scale(0.92); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .intro-title {
+            font-size: 38px;
+            font-weight: 800;
+            margin-bottom: 5px;
+            background: linear-gradient(90deg, #60a5fa, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .pulse-badge {
+            background: #ef4444;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: pulse 1.8s infinite;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7); }
+            70% { transform: scale(1.04); box-shadow: 0 0 0 10px rgba(239, 68, 68, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+        }
+
+        .intro-prayer-box {
+            font-size: 20px;
+            font-weight: 600;
+            color: #a7f3d0;
+            margin: 30px 0;
+            min-height: 65px;
+            direction: rtl;
+            line-height: 1.7;
+            border-right: 4px solid #10b981;
+            padding-right: 15px;
+            text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+        }
+
+        .start-btn {
+            background: var(--accent-gradient);
+            color: white;
+            font-size: 18px;
+            font-weight: 700;
+            padding: 16px 45px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            box-shadow: 0 8px 25px rgba(59, 130, 246, 0.35);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-top: 15px;
+        }
+
+        .start-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 35px rgba(59, 130, 246, 0.5);
+        }
+
+        /* حاوية الامتحان الرئيسية */
+        .wrapper {
+            margin-top: 85px;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border-subtle);
+        }
+
+        .quiz-metrics {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1f2937;
+            padding: 16px 28px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid var(--border-subtle);
+            font-weight: 600;
+            font-size: 15px;
+            color: #e2e8f0;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background-color: #374151;
+            border-radius: 3px;
+            margin-bottom: 35px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #3b82f6, #60a5fa);
+            transition: width 0.3s ease;
+        }
+
+        /* حماية وإغلاق كروت الأسئلة لمنع ظهور أكثر من سؤال نهائياً */
+        .question-card {
+            display: none !important;
+        }
+
+        .question-card.active {
+            display: block !important;
+            animation: slideCardIn 0.3s ease-out forwards;
+        }
+
+        @keyframes slideCardIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .question-text {
+            font-size: 21px;
+            font-weight: 700;
+            color: var(--text-main);
+            margin-bottom: 25px;
+            line-height: 1.5;
+            letter-spacing: 0.3px;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin-bottom: 25px;
+        }
+
+        .option-item {
+            background: #1f2937;
+            border: 2px solid #374151;
+            padding: 16px 24px;
+            border-radius: 12px;
+            cursor: pointer;
+            text-align: left;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+            color: #cbd5e1;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .option-item:hover {
+            background: #2d3748;
+            border-color: #3b82f6;
+            color: #60a5fa;
+            transform: translateX(4px);
+        }
+
+        .option-item.correct {
+            background-color: #064e3b !important;
+            border-color: var(--success) !important;
+            color: #a7f3d0 !important;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+        }
+
+        .option-item.incorrect {
+            background-color: #7f1d1d !important;
+            border-color: var(--error) !important;
+            color: #fca5a5 !important;
+            animation: shake 0.3s ease-in-out;
+            box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-4px); }
+            75% { transform: translateX(4px); }
+        }
+
+        .explanation-box {
+            background: linear-gradient(135deg, #064e3b, #022c22);
+            border-left: 5px solid var(--success);
+            padding: 22px;
+            border-radius: 8px;
+            margin-top: 25px;
+            display: none;
+            font-size: 15px;
+            color: #a7f3d0;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .explanation-box h4 {
+            margin: 0 0 6px 0;
+            font-size: 16px;
+            font-weight: 700;
+            color: #34d399;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 35px;
+            border-top: 1px solid var(--border-subtle);
+            padding-top: 24px;
+        }
+
+        .btn {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-primary {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #2563eb;
+        }
+
+        .btn-secondary {
+            background-color: #4b5563;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background-color: #374151;
+        }
+
+        .btn-wrong-retake {
+            background: linear-gradient(135deg, #dc2626, #e11d48);
+            color: white;
+            margin-top: 15px;
+        }
+
+        .btn-wrong-retake:hover {
+            background: linear-gradient(135deg, #ef4444, #dc2626);
+            box-shadow: 0 5px 20px rgba(239, 68, 68, 0.4);
+        }
+
+        .summary-panel {
+            text-align: center;
+            display: none;
+        }
+
+        .score-box {
+            font-size: 68px;
+            font-weight: 800;
+            color: #60a5fa;
+            margin: 20px 0;
+        }
+
+        /* أنيميشن المطر المتساقط الفاخر */
+        .heart-particle {
+            position: fixed;
+            pointer-events: none;
+            font-size: 24px;
+            z-index: 9999;
+            top: -40px;
+            animation: globalCascadeDown 2.4s linear forwards;
+        }
+
+        @keyframes globalCascadeDown {
+            0% { transform: translateY(0) scale(0.4) rotate(0deg); opacity: 0; }
+            15% { opacity: 0.85; transform: translateY(40px) scale(1) rotate(30deg); }
+            100% { transform: translateY(105vh) translateX(var(--x-move)) scale(1.2) rotate(var(--rot-move)); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- شريط الدعاء العلوي المثبت -->
+<div class="global-prayer-banner" id="globalPrayerBanner">
+    💡 لو الملف ده سهل عليكم أي حاجة، أتمنى تفتكروني بدعوة حلوة بظهر الغيب بالتوفيق وتيسير الحال.. ربنا يكلل تعبنا كلنا بالنجاح والتفوق 💡
+</div>
+
+<!-- شاشة البداية الحماسية -->
+<div id="introScreen">
+    <div class="intro-card">
+        <div class="pulse-badge">Live Simulator Active</div>
+        <div class="intro-title">Endocrine Anatomy 2025 Department Questionss</div>
+        <p style="color: #94a3b8; font-size: 16px; margin-top: 0;">Official 2025 High-Yield Department Questions</p>
+        
+        <div class="intro-prayer-box" id="introPrayerBox"></div>
+        
+        <button class="start-btn" onclick="launchExamEnvironment()">➔ Enter Examination</button>
+    </div>
+</div>
+
+<div class="wrapper" id="examWrapper" style="display: none;">
+    <div class="container">
+        <div class="quiz-metrics">
+            <span id="questionNum">Question 1 of 53</span>
+            <span id="scoreBadge">Score: 0</span>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressBarFill"></div>
+        </div>
+
+        <div id="dynamicQuizContainer">
+            <!-- Questions injected synchronously here -->
+        </div>
+
+        <div class="nav-footer">
+            <button class="btn btn-secondary" id="prevQuestionBtn" onclick="navigateQuestion(-1)" disabled>Previous</button>
+            <button class="btn btn-primary" id="nextQuestionBtn" onclick="navigateQuestion(1)">Next Question</button>
+        </div>
+
+        <!-- لوحة عرض النتيجة النهائية الذكية وعزل الأخطاء -->
+        <div class="summary-panel" id="finalSummaryPanel">
+            <h2>🎉 Simulation Terminated!</h2>
+            <p id="summaryMessageText">Review your tactical score and parameters below.</p>
+            <div class="score-box" id="finalScoreDisplay">0 / 53</div>
+            <div style="display: flex; flex-direction: column; gap: 10px; max-width: 300px; margin: 0 auto;">
+                <button class="btn btn-primary" onclick="resetFullExamState()">Restart Full Exam</button>
+                <button class="btn btn-wrong-retake" id="retakeWrongBtn" style="display: none;" onclick="startWrongQuestionsOnlyMode()">➔ Retake Wrong Questions Only</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+const prayerText = "💚 لو الملف ده سهل عليكم أي حاجة، أتمنى تفتكروني بدعوة حلوة بظهر الغيب بالتوفيق وتيسير الحال.. ربنا يكلل تعبنا كلنا بالنجاح 💚";
+let textCharIdx = 0;
+
+function playIntroTypewriter() {
+    if (textCharIdx < prayerText.length) {
+        document.getElementById("introPrayerBox").innerHTML += prayerText.charAt(textCharIdx);
+        textCharIdx++;
+        setTimeout(playIntroTypewriter, 45);
+    }
+}
+
+const masterExamSet = [
+    {
+        q: "1. The anterior pituitary arises embryologically as an:",
+        options: ["a. Invagination of the roof of the pharynx (rathke's pouch)", "b. Primitive gut", "c. Primitive lung", "d. Chromaffin cells"],
+        correct: 0,
+        rationale: "The anterior pituitary (adenohypophysis) develops from Rathke's pouch, which is an upward invagination of the oral ectoderm from the roof of the primitive pharynx."
+    },
+    {
+        q: "2. What connects hypothalamus to the pituitary?",
+        options: ["a. Infundibulam", "b. Corpus callosum", "c. Anterior", "d. Cerebral cortex"],
+        correct: 0,
+        rationale: "The infundibulum, also known as the pituitary stalk, physically and functionally connects the hypothalamus to the pituitary gland."
+    },
+    {
+        q: "3. Hypothalamus is a part of",
+        options: ["a. Midbrain", "b. Forebrain", "c. Hind brain", "d. Future brain"],
+        correct: 1,
+        rationale: "The hypothalamus is a major structure of the diencephalon, which is a subdivision of the forebrain (prosencephalon)."
+    },
+    {
+        q: "4. Hormones produced in hypothalamus are",
+        options: ["a. Oxytocin and estrogen", "b. Oxytocin and testosterone", "c. Oxytocin and Antidiuretic hormone", "d. Oxytocin and thyroxine"],
+        correct: 2,
+        rationale: "Oxytocin and Antidiuretic Hormone (ADH) are synthesized by the paraventricular and supraoptic nuclei of the hypothalamus, respectively."
+    },
+    {
+        q: "5. Which of the following events could be a result of damage to hypothalamus portal system?",
+        options: ["a. Decreased secretion of ADH", "b. Decreased secretion oxytocin", "c. Decreased secretion TSH", "d. Decreased secretion PTH"],
+        correct: 2,
+        rationale: "The portal system transports releasing hormones from the hypothalamus to the anterior pituitary. Damage would reduce the secretion of anterior pituitary hormones like TSH."
+    },
+    {
+        q: "6. If hypothalamus fails to secrete GnRH the effect would be",
+        options: ["a. Hypersecretion of oxytocin", "b. Hypersecretion of prolactin", "c- Hypersecretion of pituitary gonadotropins", "d. Hyposecretion of pituitary gonadotropins"],
+        correct: 3,
+        rationale: "Gonadotropin-releasing hormone (GnRH) stimulates the anterior pituitary to secrete gonadotropins (FSH and LH). A lack of GnRH results in their hyposecretion."
+    },
+    {
+        q: "7. There are 2 types of nuclei in the posterior pituitary. The paraventricular nucleus and the supraoptic nuclue. Which on secretes oxytocin?",
+        options: ["a. Paraventricular", "b. Acidophiles", "c. Basophiles", "d. Chromaffin"],
+        correct: 0,
+        rationale: "The paraventricular nucleus of the hypothalamus is primarily responsible for synthesizing oxytocin."
+    },
+    {
+        q: "8. Which of the following structures control hormone secretions from the anterior lobe of the pituitary gland?",
+        options: ["a. The hypothalamus", "b. The cerebral cortex", "c. The limbic system", "d. Optic chiasma"],
+        correct: 0,
+        rationale: "The hypothalamus secretes releasing and inhibiting hormones that directly control the endocrine functions of the anterior pituitary."
+    },
+    {
+        q: "9. Which of the parts of the posterior pituitary is the connection to the hypothalamus?",
+        options: ["a. Pars nervosa", "b. Median eminence", "c. Infundibular stalk", "d. Paraventricular nucleus"],
+        correct: 2,
+        rationale: "The infundibular stalk forms the direct physical connection between the hypothalamus and the pars nervosa."
+    },
+    {
+        q: "10. Which of the following structures is the arterial supply of pituitary gland?",
+        options: ["a. Dural venous sinuses", "b. Inferior hypophyseal arteries", "c. Portal system", "d. External carotid artery"],
+        correct: 1,
+        rationale: "The pituitary gland receives its arterial blood supply from the superior and inferior hypophyseal arteries, which branch from the internal carotid artery."
+    },
+    {
+        q: "11. Tropic hormones are those that act on target endocrine gland to promote hormone secretion. Which of these is not a tropic hormone (act on exocrine gland)?",
+        options: ["a. LH", "b. GH", "c. FSH", "d. Prolactin"],
+        correct: 3,
+        rationale: "Prolactin is not a tropic hormone because it acts directly on exocrine tissue (the mammary glands) to stimulate milk production, rather than targeting another endocrine gland."
+    },
+    {
+        q: "12. Which of the following is an accumulation and releasing centre of neurohormone?",
+        options: ["a. Hypothalamus", "b. Anterior lobe of pituitary gland", "c. Posterior pituitary gland", "d. Intermediate lobe of pituitary"],
+        correct: 2,
+        rationale: "The posterior pituitary does not synthesize hormones; it acts as a storage and releasing center for neurohormones produced by the hypothalamus."
+    },
+    {
+        q: "13. Superior thyroid artery arises from:",
+        options: ["a. external carotid artery.", "b. Internal carotid artery.", "c. Subclavian artery.", "d. Arch of aorta."],
+        correct: 0,
+        rationale: "The superior thyroid artery is the first anterior branch of the external carotid artery."
+    },
+    {
+        q: "14. The thyroid consists of two lobes connected by a narrow isthmus which is related to tracheal ring. Which tracheal rings are generally related to isthmus?",
+        options: ["a. 1st and 2nd", "b. 1st, 2nd and 3rd", "c. 2nd and 3rd", "d. 2nd, 3rd and 4th"],
+        correct: 3,
+        rationale: "Anatomically, the isthmus of the thyroid gland typically crosses anterior to the 2nd, 3rd, and 4th tracheal rings."
+    },
+    {
+        q: "15. Thyroid gland is located deep in the anterior neck triangle. lies deep to which muscles?",
+        options: ["a. Digastric muscles", "b. Omohyoid muscles", "c. Sternothyroid and Sternohyoid", "d. Thyrohyoid and myelohyoid"],
+        correct: 2,
+        rationale: "The thyroid gland is situated deep to the infrahyoid (strap) muscles, specifically the sternothyroid and sternohyoid muscles."
+    },
+    {
+        q: "16. The development of thyroid gland is marked by a depression called foramen cecum in the floor of the primitive pharynx. The foramen caecum gives rise to a diverticulum which later elongates and descends anterior to the hyoid bone and thyroid cartilage to assume the adult position. What is this diverticulum called?",
+        options: ["a. Hyoglossal duct", "b. Laryngeal diverticulum", "c. Respiratory diverticulum", "d. Thyroglossal duct"],
+        correct: 3,
+        rationale: "The thyroglossal duct is the embryological tract through which the developing thyroid gland descends from the base of the tongue (foramen cecum) to its final position in the neck."
+    },
+    {
+        q: "17. Which of the following hormones is not synthesized by the brain?",
+        options: ["a. thyrotropin-releasing hormone", "b. antidiuretic hormone", "c. prolactin-releasing hormone", "d. follicle-stimulating hormone"],
+        correct: 3,
+        rationale: "Follicle-stimulating hormone (FSH) is synthesized by gonadotroph cells in the anterior pituitary gland, which is an endocrine organ, not part of the brain."
+    },
+    {
+        q: "18. Which of the following hormones has the least in common with the others?",
+        options: ["a. adrenocorticotropic hormone", "b. follicle-stimulating hormone", "c. thyroxine", "d. prolactin"],
+        correct: 2,
+        rationale: "Thyroxine (T4) is an amine hormone secreted by the thyroid gland. The other three are peptide/protein hormones secreted by the anterior pituitary gland."
+    },
+    {
+        q: "19. Which hormone would no longer be secreted if the hypothalamo-hypophyseal tract were destroyed?",
+        options: ["a. oxytocin", "b. follicle-stimulating hormone", "c. growth hormone", "d. adrenocorticotropic hormone"],
+        correct: 0,
+        rationale: "The hypothalamo-hypophyseal tract physically transports oxytocin and ADH from the hypothalamus to the posterior pituitary. Its destruction would stop the secretion of these specific hormones."
+    },
+    {
+        q: "20. The ___ has/have no other function but hormone production, whereas the rest of these produce other secretions in addition to hormones.",
+        options: ["a. liver", "b. salivary glands", "c. parathyroid glands", "d. pancreas"],
+        correct: 2,
+        rationale: "The parathyroid glands are exclusively endocrine glands. The liver, salivary glands, and pancreas all have significant exocrine functions."
+    },
+    {
+        q: "21. Which of these glands has more exocrine than endocrine tissue?",
+        options: ["a. the pancreas", "b. the adenohypophysis", "c. the thyroid gland", "d. the pineal gland"],
+        correct: 0,
+        rationale: "The pancreas is overwhelmingly an exocrine organ (about 98% acinar tissue producing digestive enzymes), with only a small fraction dedicated to endocrine function (Islets of Langerhans)."
+    },
+    {
+        q: "22. ___ leads to increased osteoclast activity and elevates the blood calcium concentration.",
+        options: ["a. Parathyroid hormone", "b. Calcitonin", "c. Aldosterone", "d. ACTH"],
+        correct: 0,
+        rationale: "Parathyroid hormone (PTH) regulates calcium homeostasis by stimulating osteoclasts to break down bone matrix, thereby releasing calcium into the bloodstream."
+    },
+    {
+        q: "23. Both the ___ are involved in the synthesis of calcitriol and erythropoietin.",
+        options: ["a. anterior and posterior pituitary", "b. liver and kidneys", "c. parathyroids and pancreatic islets", "d. epidermis and liver"],
+        correct: 1,
+        rationale: "The kidneys convert calcidiol into active calcitriol and produce the majority of the body's erythropoietin. The liver synthesizes calcidiol and produces a small amount of erythropoietin."
+    },
+    {
+        q: "24. George is a 43-year-old construction worker who has developed a swelling in his neck that is painful and continues to grow. He visited the doctor and confided to his clinician that he has also lost weight and has become very hyperactive. What gland does the clinician suspect is functioning abnormally?",
+        options: ["a. pituitary", "b. thyroid", "c. adrena", "d. pancreas"],
+        correct: 1,
+        rationale: "A growing neck mass (goiter) combined with weight loss and hyperactivity are classic systemic signs of an overactive thyroid gland (hyperthyroidism)."
+    },
+    {
+        q: "25. Which of the following is an example of the endocrine glands?",
+        options: ["a. parotid gland.", "b. wax glands.", "c. pituitary gland.", "d. prostate."],
+        correct: 2,
+        rationale: "The pituitary gland releases its hormones directly into the blood without the use of ducts, making it a true endocrine gland."
+    },
+    {
+        q: "26. Calcitonin is a hormone produced by the",
+        options: ["a. bones", "b. thyroid gland", "c. pituitary gland", "d. thymus bland"],
+        correct: 1,
+        rationale: "Calcitonin is synthesized and secreted by the parafollicular cells (C cells) located within the thyroid gland."
+    },
+    {
+        q: "27. The hormone secreted by the kidneys is",
+        options: ["a. Cytokinin", "b. Erythropoietin", "c. Erythromycin", "d. Thymine"],
+        correct: 1,
+        rationale: "The kidneys monitor blood oxygen levels and secrete the hormone erythropoietin to stimulate red blood cell production when oxygen levels are low."
+    },
+    {
+        q: "28. Which of the following hormones function to ultimately cause the formation of red blood cells?",
+        options: ["a. calcitriol", "b. thyroxine", "c. erythropoietin", "d. growth hormone"],
+        correct: 2,
+        rationale: "Erythropoietin acts directly on the bone marrow to stimulate erythropoiesis (the formation of red blood cells)."
+    },
+    {
+        q: "29. Which of the following hormones is involved in maintaining pregnancy?",
+        options: ["a. progesterone", "b. glucocorticoid", "c. growth hrmone", "d. prolactin"],
+        correct: 0,
+        rationale: "Progesterone is the primary hormone responsible for maintaining the uterine lining and preventing early uterine contractions throughout pregnancy."
+    },
+    {
+        q: "30. Endocrine glands differ from exocrine glands in that:",
+        options: ["a. Endocrine glands are ductless and exocrine glands release secretions at the body's surface or into ducts.", "b. Endocrine glands release hormones, whereas exocrine glands release waste.", "c. Endocrine glands are formed by epithelial tissue, but exocrine glands are primarily connective tissue.", "d. Endocrine glands are all interconnected; whereas exocrine glands act completely independently."],
+        correct: 0,
+        rationale: "The fundamental structural difference is that endocrine glands are ductless (secreting into blood), while exocrine glands use ducts to route their products to specific surfaces or cavities."
+    },
+    {
+        q: "31. Which of the following is an example of the exocrine glands?",
+        options: ["a. salivary glands.", "b. pituitary gland.", "c. thyroid gland.", "d. prostate.", "e. both a and d."],
+        correct: 4,
+        rationale: "Both the salivary glands and the prostate gland secrete their fluids via a ductal system, classifying them as exocrine."
+    },
+    {
+        q: "32. Which of the following is an example of mixed gland?",
+        options: ["a. salivary glands.", "b. thyroid gland.", "c. ovary.", "d. suprarenal gland."],
+        correct: 2,
+        rationale: "The ovary is a mixed gland because it has both an exocrine function (releasing egg cells/ova) and an endocrine function (secreting estrogen and progesterone)."
+    },
+    {
+        q: "33. When comparing the endocrine system and the nervous system, the endocrine system generally:",
+        options: ["a. is faster-acting than the nervous system.", "b. produces effects that are of shorter duration.", "c. uses blood-borne chemical messengers.", "d. relies less on chemical messengers."],
+        correct: 2,
+        rationale: "The endocrine system relies on hormones traveling systemically through the bloodstream to reach target cells, resulting in broader and longer-lasting effects than neural signals."
+    },
+    {
+        q: "34. Hypothalamus connected to pituitary gland via",
+        options: ["a. Nerves", "b. Blood", "c. Pituitary stalk (infundibulum)", "d. No connection"],
+        correct: 2,
+        rationale: "The infundibulum (pituitary stalk) is the physical conduit containing both the neural fibers and the portal vasculature linking the two structures."
+    },
+    {
+        q: "35. The pituitary gland lies in the",
+        options: ["a. Nasal fossa", "b. Sella turcica", "c. Infront of the medulla oblongata", "d. Insula"],
+        correct: 1,
+        rationale: "The pituitary gland is anatomically protected within the sella turcica, a saddle-shaped depression in the sphenoid bone."
+    },
+    {
+        q: "36. Which approach does the surgeon take for a pituitary gland surgery?",
+        options: ["a. Trans-oral", "b. Trans-cortex", "c. Trans-rectal", "d- Trans-sphenoidal"],
+        correct: 3,
+        rationale: "The transsphenoidal approach allows surgeons to access the pituitary gland directly through the nasal cavity and sphenoid sinus without opening the cranium."
+    },
+    {
+        q: "37 A. Which artery generally gives rise to the superior thyroid artery?",
+        options: ["a. External carotid artery", "b. Internal carotid artery", "c. Brachiocephalic trunk", "d. Thyrocervical trunk"],
+        correct: 0,
+        rationale: "The superior thyroid artery is the first anterior branch of the external carotid artery."
+    },
+    {
+        q: "37 B. Which artery generally gives rise to inferior thyroid artery?",
+        options: ["a. External carotid artery", "b. Internal carotid artery", "c. Brachiocephalic trunk", "d. Thyrocervical trunk"],
+        correct: 3,
+        rationale: "The inferior thyroid artery is a major branch of the thyrocervical trunk, which originates from the first part of the subclavian artery."
+    },
+    {
+        q: "38. Thyroid Ima artery... Which part of the gland is supplied by this artery?",
+        options: ["a. Apex", "b. Base", "c. Isthmus", "d. Lateral surfaces"],
+        correct: 2,
+        rationale: "The thyroid ima artery, an anatomical variant, ascends anterior to the trachea to primarily supply the isthmus of the thyroid gland."
+    },
+    {
+        q: "39 A. Where does the superior thyroid vein drain?",
+        options: ["a. Brachiocephalic vein", "b. External jugular vein", "c. Internal Jugular vein", "d. Subclavian vein"],
+        correct: 2,
+        rationale: "The superior thyroid vein accompanies the superior thyroid artery and drains directly into the internal jugular vein."
+    },
+    {
+        q: "39 B. Where does the middle thyroid vein drain?",
+        options: ["a. Brachiocephalic vein", "b. External jugular vein", "c. Internal Jugular vein", "d. Subclavian vein"],
+        correct: 2,
+        rationale: "Similar to the superior vein, the middle thyroid vein follows a direct lateral path to drain into the internal jugular vein."
+    },
+    {
+        q: "39 C. Where does the inferior thyroid artery drain? (Text error: meant inferior thyroid vein)",
+        options: ["a. Brachiocephalic vein", "b. External jugular vein", "c. Internal Jugular vein", "d. Subclavian vein"],
+        correct: 0,
+        rationale: "The inferior thyroid veins descend into the thorax and typically drain into the left and right brachiocephalic veins."
+    },
+    {
+        q: "40. Superior thyroid artery descends to the superior pole... Which is this nerve related with the superior thyroid artery?",
+        options: ["a. External laryngeal nerve", "b. Internal laryngeal nerve", "c. Recurrent laryngeal nerve", "d. Superior laryngeal nerve"],
+        correct: 0,
+        rationale: "The external branch of the superior laryngeal nerve runs in very close proximity to the superior thyroid artery as it approaches the upper pole of the gland."
+    },
+    {
+        q: "41. Given this close relationship of superior thyroid artery with external laryngeal nerve... where do you like to ligate the artery during the surgical removal of thyroid gland (thyroidectomy)?",
+        options: ["a. Away from the apex", "b. Close to the apex", "c. It does not matter"],
+        correct: 1,
+        rationale: "Ligation should occur as close to the apex of the thyroid as possible, as the nerve diverges from the artery higher up."
+    },
+    {
+        q: "42. Given this close relationship of inferior thyroid artery with the nerve... where do you like to ligate the artery during the surgical removal of thyroid gland (thyroidectomy)?",
+        options: ["a. Away from the base", "b. Close to the base", "c. It does not matter"],
+        correct: 0,
+        rationale: "The recurrent laryngeal nerve intimately crosses the inferior thyroid artery near the base of the gland; therefore, the artery should be ligated further away laterally to prevent nerve damage."
+    },
+    {
+        q: "43. What is the name of the cells producing the hormone in adrenal medulla?",
+        options: ["a. F cells", "b. Chief cells", "c. Principal cells", "d. Chromaffin cells"],
+        correct: 3,
+        rationale: "Chromaffin cells are the modified sympathetic neuroendocrine cells of the adrenal medulla responsible for secreting catecholamines."
+    },
+    {
+        q: "44. ACTH controls the secretion of",
+        options: ["a. Cortisol", "b. Aldosterone", "c. Epinephrine", "d. Testosterone"],
+        correct: 0,
+        rationale: "Adrenocorticotropic hormone (ACTH) primarily regulates the zona fasciculata of the adrenal cortex to secrete glucocorticoids, such as cortisol."
+    },
+    {
+        q: "45. Where is the adrenal gland located?",
+        options: ["a. upper pole of each kidney", "b. near the ureters", "c. urinary bladder", "d. urethra"],
+        correct: 0,
+        rationale: "The adrenal (suprarenal) glands rest directly atop the superior poles of the kidneys."
+    },
+    {
+        q: "46. The blood supply to these glands is done through the branches of which artery?",
+        options: ["a. renal arteries", "b. femoral arteries", "c. internal iliac arteries", "d. external iliac arteries"],
+        correct: 0,
+        rationale: "The inferior suprarenal arteries branch directly off the left and right renal arteries to supply the gland."
+    },
+    {
+        q: "47. Which of the following is the group of steroid hormones?",
+        options: ["a. glucocorticoids", "b. mineral-corticoids", "c. sex hormones", "d. all of the above"],
+        correct: 3,
+        rationale: "All hormones produced by the adrenal cortex (glucocorticoids, mineralocorticoids, and adrenal androgens) are steroid hormones derived from cholesterol."
+    },
+    {
+        q: "48. Which of the following is not the metabolic effect shown b glucocorticoids?",
+        options: ["a. hyper-glycaemia", "b. breakdown of proteins", "c. suppression of immune responses", "d. lipolysis"],
+        correct: 2,
+        rationale: "While glucocorticoids strongly suppress the immune system, this is an anti-inflammatory/immunosuppressive effect, not a primary metabolic mechanism."
+    },
+    {
+        q: "49. Which of the following statement is NOT true?",
+        options: ["a. glucocorticoids is stimulated by ACTH from posterior cavity", "b. adrenal cortex is essential for life but not medulla", "c. sex hormones mainly secreted by adrenal cortex are male hormones", "d. adrenaline has greater effect on heart."],
+        correct: 0,
+        rationale: "ACTH is secreted by the anterior lobe (adenohypophysis) of the pituitary gland, not the posterior cavity."
+    },
+    {
+        q: "50. Adrenaline and non adrenalin are extensively secreted by the nerve impulses of which system?",
+        options: ["a. parasympathetic system", "b. central nervous system", "c. somatic nervous system", "d. sympathetic system"],
+        correct: 3,
+        rationale: "The adrenal medulla functions essentially as a specialized ganglion of the sympathetic nervous system, releasing catecholamines into the blood upon sympathetic stimulation."
+    },
+    {
+        q: "51. adrenal cortex is originated from",
+        options: ["a. ectoderm", "b. mesoderm", "c. endoderm", "d. meso-ectoderm"],
+        correct: 1,
+        rationale: "Embryologically, the glandular tissue of the adrenal cortex develops from the mesoderm."
+    },
+    {
+        q: "52. adrenal medulla is originated from",
+        options: ["a. ectoderm", "b. mesoderm", "c. endoderm", "d. meso-ectoderm"],
+        correct: 0,
+        rationale: "The adrenal medulla arises from neural crest cells, which are derived from the embryonic ectoderm (often referred directly as ectodermal genesis)."
+    },
+    {
+        q: "53. Which of the following best describes the shape of the left adrenal gland?",
+        options: ["a. Pyramidal", "b. Semi-lunar", "c. Triangular", "d. Kidney-shaped"],
+        correct: 1,
+        rationale: "Anatomically, the left adrenal gland has a distinct crescent or semi-lunar shape, contrasting with the pyramidal shape of the right gland."
+    },
+    {
+        q: "54. Regarding the suprarenal glands, all the following statements are correct, except:",
+        options: ["a. The right gland is drained into the inferior vena cava.", "b. The left gland is related anteriorly to the tail of the pancreas.", "c- The left gland is related to inferior vena cava drainage directly.", "d. Each gland receives three suprarenal arteries."],
+        correct: 2,
+        rationale: "The left suprarenal vein does not drain directly into the inferior vena cava; it drains into the left renal vein."
+    },
+    {
+        q: "55. Regarding the suprarenal glands, the following statements are correct, except:",
+        options: ["a. They are retroperitoneal organs.", "b. They are surrounded by renal fascia.", "c. each one is supplied by two suprarenal arteries.", "d. Suprarenal cortical hyperplasia results in Cushing's syndrome."],
+        correct: 2,
+        rationale: "Each adrenal gland is highly vascular and receives its arterial supply from three sources: the superior, middle, and inferior suprarenal arteries."
+    },
+    {
+        q: "56. Regarding the suprarenal glands, all the following statements are correct except:",
+        options: ["a. The left gland is semilunar in shape.", "b. The right gland lies deep to the inferior vena cava.", "c. The left gland lies deep to the stomach.", "d. The right gland reaches the hilum of the kidney,"],
+        correct: 3,
+        rationale: "The right adrenal gland sits strictly upon the superior pole of the kidney and does not typically extend inferiorly as far as the renal hilum."
+    },
+    {
+        q: "57. .......... encloses thyroid, responsible for its movement during swallowing",
+        options: ["a. Prevertebral fascia", "b. Pretracheal fascia", "c. Investing layer of the deep cervical fascia", "d. Superficial fascia"],
+        correct: 1,
+        rationale: "The pretracheal layer of the deep cervical fascia binds the thyroid gland to the larynx and trachea, causing the gland to rise during the act of swallowing."
+    },
+    {
+        q: "58. Development of thyroid gland starts in which week of intrauterine life?",
+        options: ["a. 12th week", "b. 15th week", "c. 3rd week", "d. 7th week"],
+        correct: 2,
+        rationale: "Embryological development of the thyroid begins relatively early, around the 3rd to 4th week of gestation."
+    },
+    {
+        q: "59. Thyroid gland reach its final destination in the neck at:",
+        options: ["a. 12th week", "b. 15th week", "c. 3rd week", "d. 7th week"],
+        correct: 3,
+        rationale: "By the 7th week of embryonic development, the thyroid gland has typically descended through the thyroglossal duct to rest in its final anatomical position."
+    },
+    {
+        q: "60. A patient undergoes thyroid surgery following which he develops perioral tingling. his blood calcium is 8.9 meq/l next step in the management is ?",
+        options: ["a. vitamin D orally", "b. oral calcium and vitamin D", "c. intravenous calcium gluconate and serial monitoring", "d. wait for calcium to decrease to less than 7 meq/l"],
+        correct: 1,
+        rationale: "Mild symptoms (tingling) with calcium levels near normal typically warrant oral calcium and vitamin D supplementation."
+    },
+    {
+        q: "61. Hypoparathyroidism following thyroid surgery occurs with in ?",
+        options: ["a. 24 hours", "b. 2-5 days", "c. 7-14 days", "d. 2-3 weeks"],
+        correct: 1,
+        rationale: "Transient hypocalcemia from parathyroid stunning or inadvertent removal usually presents clinically and biochemically between 2 to 5 days post-surgery."
+    },
+    {
+        q: "62. Which of the following is not a complication of total thyroidectomy?",
+        options: ["a. Bleeding", "b. airway obstruction", "c. hoarseness", "d. hypercalcemia"],
+        correct: 3,
+        rationale: "A known complication is hypocalcemia (due to parathyroid damage), not hypercalcemia."
+    },
+    {
+        q: "63. Lateral aberrant thyroid refers to ?",
+        options: ["a. congenital thyroid abnormality", "b. metastatic foci from primary in the thyroid", "c. struma ovarii", "d. lingual thyroid"],
+        correct: 0,
+        rationale: "In classic anatomical and embryological terms, 'lateral aberrant thyroid' describes a congenital abnormality where thyroid tissue arrests laterally during development."
+    },
+    {
+        q: "64. Enlargement of the thyroid is called",
+        options: ["a. Diabetes", "b. Goitre", "c. Cretinism", "d. Myxoedema"],
+        correct: 1,
+        rationale: "Goiter is the general medical terminology utilized for any abnormal gross enlargement of the thyroid gland."
+    },
+    {
+        q: "65. The thyroid develops from?",
+        options: ["a. Ectoderm", "b. Mesoderm", "c. dorsal pharyngeal gut endoderm", "d. ventral pharyngeal gut endoderm"],
+        correct: 3,
+        rationale: "The thyroid gland originates from an endodermal thickening in the floor (ventral wall) of the primitive pharynx."
+    },
+    {
+        q: "66. The isthmus of the thyroid gland :",
+        options: ["a. Lies in front of the 4th-8th tracheal rings", "b. Contains follicles the epithelium of which is commonly squamous", "c. Has an anastomosis between the right and left superior thyroid arteries along its lower border", "d. May be anchored to the hyoid bone by muscular tissue"],
+        correct: 3,
+        rationale: "A fibromuscular band known as the levator glandulae thyroideae can occasionally extend from the isthmus or pyramidal lobe to anchor onto the hyoid bone."
+    },
+    {
+        q: "67. Concerning the parathyroid glands:",
+        options: ["a. Those named superior are also called parathyroids III", "b. They may lie in the inferior mediastinum", "c. Parathyroids IV are drawn caudally by the developing heart", "d. They develop from the primitive pharynx"],
+        correct: 3,
+        rationale: "The parathyroid glands are endodermal derivatives originating from the 3rd and 4th pharyngeal pouches of the primitive pharynx."
+    },
+    {
+        q: "68. The suprarenal glands:",
+        options: ["a. are symmetrical in shape", "b. Each gland receives blood only from its corresponding adrenal artery.", "c. Each gland is usually drained by a single vein.", "d. The inferior vena cava is an anterior relation of the left suprarenal gland."],
+        correct: 2,
+        rationale: "While the arterial supply to each suprarenal gland is extensive, the venous drainage typically converges into a single primary suprarenal vein on each side."
+    }
+];
+
+// تفعيل نظام الحفظ التلقائي للتقدم ضد الـ Refresh باستخدام LocalStorage الآمن
+let localStorageKey = "endocrine_anatomy_exam_state";
+let activeQuestionsList = [...masterExamSet];
+let currentTrackIdx = 0;
+let sessionScore = 0;
+let trackingSelections = new Array(activeQuestionsList.length).fill(null);
+let wrongQuestionsIndices = [];
+
+function loadExamStateFromStorage() {
+    let savedState = localStorage.getItem(localStorageKey);
+    if (savedState) {
+        try {
+            let parsed = JSON.parse(savedState);
+            currentTrackIdx = parsed.currentTrackIdx || 0;
+            sessionScore = parsed.sessionScore || 0;
+            trackingSelections = parsed.trackingSelections || new Array(activeQuestionsList.length).fill(null);
+            
+            // استعادة الأسئلة الخاطئة برمجياً عن طريق مطابقة نصوص الأسئلة النشطة
+            if (parsed.wrongQuestionsText && parsed.wrongQuestionsText.length > 0) {
+                wrongQuestionsIndices = masterExamSet.filter(item => parsed.wrongQuestionsText.includes(item.q));
+            }
+            
+            // إذا كان الطالب قد أنهى الامتحان بالفعل قبل الريفرش، اعرض لوحة النتائج مباشرة
+            if (parsed.isFinished) {
+                displayFinalSummaryReport();
+                return;
+            }
+        } catch (e) {
+            console.error("Error parsing local storage exam state", e);
+        }
+    }
+    renderActiveQuizSet();
+}
+
+function saveExamStateToStorage(isFinished = false) {
+    let stateObj = {
+        currentTrackIdx: currentTrackIdx,
+        sessionScore: sessionScore,
+        trackingSelections: trackingSelections,
+        wrongQuestionsText: wrongQuestionsIndices.map(item => item.q),
+        isFinished: isFinished
+    };
+    localStorage.setItem(localStorageKey, JSON.stringify(stateObj));
+}
+
+function playIntroTypewriter() {
+    if (textCharIdx < prayerText.length) {
+        document.getElementById("introPrayerBox").innerHTML += prayerText.charAt(textCharIdx);
+        textCharIdx++;
+        setTimeout(playIntroTypewriter, 45);
+    }
+}
+
+function launchExamEnvironment() {
+    document.getElementById("introScreen").style.display = "none";
+    document.getElementById("globalPrayerBanner").style.display = "block";
+    document.getElementById("examWrapper").style.display = "block";
+    loadExamStateFromStorage();
+}
+
+function renderActiveQuizSet() {
+    const container = document.getElementById('dynamicQuizContainer');
+    container.innerHTML = '';
+    
+    activeQuestionsList.forEach((item, index) => {
+        const card = document.createElement('div');
+        card.className = `question-card ${index === currentTrackIdx ? 'active' : ''}`;
+        card.id = `q-card-${index}`;
+        
+        const qText = document.createElement('div');
+        qText.className = 'question-text';
+        qText.innerText = item.q;
+        card.appendChild(qText);
+        
+        const optionsDiv = document.createElement('div');
+        optionsDiv.className = 'options-list';
+        
+        item.options.forEach((optionText, optionIndex) => {
+            const optionButton = document.createElement('button');
+            optionButton.className = 'option-item';
+            optionButton.innerText = optionText;
+            optionButton.onclick = (e) => processSelectedAnswer(index, optionIndex, e);
+            
+            // في حالة عمل ريفريش، استعد تلوين الخيارات التي تم حلها مسبقاً
+            if (trackingSelections[index] !== null) {
+                if (optionIndex === item.correct) {
+                    optionButton.classList.add('correct');
+                } else if (optionIndex === trackingSelections[index]) {
+                    optionButton.classList.add('incorrect');
+                }
+            }
+            optionsDiv.appendChild(optionButton);
+        });
+        card.appendChild(optionsDiv);
+        
+        const explanationBoxElement = document.createElement('div');
+        explanationBoxElement.className = 'explanation-box';
+        explanationBoxElement.id = `explanation-box-${index}`;
+        explanationBoxElement.innerHTML = `<h4>💡 Rationale:</h4>${item.rationale}`;
+        
+        if (trackingSelections[index] !== null) {
+            explanationBoxElement.style.display = 'block';
+        }
+        card.appendChild(explanationBoxElement);
+        
+        container.appendChild(card);
+    });
+    
+    document.getElementById('scoreBadge').innerText = `Score: ${sessionScore}`;
+    document.getElementById('prevQuestionBtn').disabled = currentTrackIdx === 0;
+    if (currentTrackIdx === activeQuestionsList.length - 1) {
+        document.getElementById('nextQuestionBtn').innerText = 'Submit Assessment';
+    } else {
+        document.getElementById('nextQuestionBtn').innerText = 'Next Question';
+    }
+    updateInterfaceState();
+}
+
+function processSelectedAnswer(questionIndex, chosenIndex, event) {
+    if (trackingSelections[questionIndex] !== null) return;
+    
+    trackingSelections[questionIndex] = chosenIndex;
+    const currentQuestionData = activeQuestionsList[questionIndex];
+    const cardElement = document.getElementById(`q-card-${questionIndex}`);
+    const optionButtons = cardElement.querySelectorAll('.option-item');
+    const feedbackBox = document.getElementById('explanation-box-' + questionIndex);
+    
+    if (chosenIndex === currentQuestionData.correct) {
+        optionButtons[chosenIndex].classList.add('correct');
+        sessionScore++;
+        triggerTopToBottomCascade();
+    } else {
+        optionButtons[chosenIndex].classList.add('incorrect');
+        optionButtons[currentQuestionData.correct].classList.add('correct');
+        if (!wrongQuestionsIndices.includes(currentQuestionData)) {
+            wrongQuestionsIndices.push(currentQuestionData);
+        }
+    }
+    
+    document.getElementById('scoreBadge').innerText = `Score: ${sessionScore}`;
+    feedbackBox.style.display = 'block';
+    saveExamStateToStorage(false);
+}
+
+function triggerTopToBottomCascade() {
+    const cascadeGems = ['✨', '⭐', '❤️', '💖', '🌟', '💕', '💫'];
+    for (let i = 0; i < 22; i++) {
+        const particle = document.createElement('div');
+        particle.className = 'heart-particle';
+        particle.innerText = cascadeGems[Math.floor(Math.random() * cascadeGems.length)];
+        
+        const randomLeft = Math.random() * 100;
+        particle.style.left = `${randomLeft}%`;
+        
+        const moveX = (Math.random() - 0.5) * 140;
+        const moveRot = (Math.random() - 0.5) * 540;
+        
+        particle.style.setProperty('--x-move', `${moveX}px`);
+        particle.style.setProperty('--rot-move', `${moveRot}deg`);
+        
+        particle.style.fontSize = `${Math.floor(Math.random() * 10) + 18}px`;
+        const randomDelay = Math.random() * 0.5;
+        particle.style.animationDelay = `${randomDelay}s`;
+        
+        document.body.appendChild(particle);
+        setTimeout(() => { particle.remove(); }, 2400);
+    }
+}
+
+function navigateQuestion(direction) {
+    const currentlyActiveCard = document.getElementById(`q-card-${currentTrackIdx}`);
+    if (currentlyActiveCard) {
+        currentlyActiveCard.classList.remove('active');
+    }
+    
+    currentTrackIdx += direction;
+    saveExamStateToStorage(false);
+    
+    if (currentTrackIdx >= activeQuestionsList.length) {
+        displayFinalSummaryReport();
+    } else {
+        const nextTargetCard = document.getElementById(`q-card-${currentTrackIdx}`);
+        if (nextTargetCard) {
+            nextTargetCard.classList.add('active');
+        }
+        
+        document.getElementById('prevQuestionBtn').disabled = currentTrackIdx === 0;
+        if (currentTrackIdx === activeQuestionsList.length - 1) {
+            document.getElementById('nextQuestionBtn').innerText = 'Submit Assessment';
+        } else {
+            document.getElementById('nextQuestionBtn').innerText = 'Next Question';
+        }
+        updateInterfaceState();
+    }
+}
+
+function updateInterfaceState() {
+    document.getElementById('questionNum').innerText = `Question ${currentTrackIdx + 1} of ${activeQuestionsList.length}`;
+    const horizontalProgressPercent = (currentTrackIdx / activeQuestionsList.length) * 100;
+    document.getElementById('progressBarFill').style.width = `${horizontalProgressPercent}%`;
+}
+
+function displayFinalSummaryReport() {
+    saveExamStateToStorage(true);
+    document.getElementById('dynamicQuizContainer').style.display = 'none';
+    document.querySelector('.quiz-metrics').style.display = 'none';
+    document.querySelector('.progress-bar').style.display = 'none';
+    document.getElementById('prevQuestionBtn').style.display = 'none';
+    document.getElementById('nextQuestionBtn').style.display = 'none';
+    
+    document.getElementById('finalSummaryPanel').style.display = 'block';
+    document.getElementById('finalScoreDisplay').innerText = `${sessionScore} / ${activeQuestionsList.length}`;
+    
+    const retakeWrongBtn = document.getElementById('retakeWrongBtn');
+    if (wrongQuestionsIndices.length > 0) {
+        retakeWrongBtn.style.display = 'inline-block';
+        document.getElementById('summaryMessageText').innerText = `You have ${wrongQuestionsIndices.length} mistakes. Click below to target them directly!`;
+    } else {
+        retakeWrongBtn.style.display = 'none';
+        document.getElementById('summaryMessageText').innerText = "Incredible! Flawless execution. Perfect Score!";
+    }
+}
+
+function resetFullExamState() {
+    localStorage.removeItem(localStorageKey);
+    window.location.reload();
+}
+
+function startWrongQuestionsOnlyMode() {
+    activeQuestionsList = [...wrongQuestionsIndices];
+    wrongQuestionsIndices = [];
+    currentTrackIdx = 0;
+    sessionScore = 0;
+    trackingSelections = new Array(activeQuestionsList.length).fill(null);
+    saveExamStateToStorage(false);
+    
+    document.getElementById('finalSummaryPanel').style.display = 'none';
+    document.getElementById('dynamicQuizContainer').style.display = 'block';
+    document.querySelector('.quiz-metrics').style.display = 'flex';
+    document.querySelector('.progress-bar').style.display = 'block';
+    document.getElementById('prevQuestionBtn').style.display = 'inline-block';
+    document.getElementById('nextQuestionBtn').style.display = 'inline-block';
+    document.getElementById('nextQuestionBtn').innerText = activeQuestionsList.length === 1 ? 'Submit Assessment' : 'Next Question';
+    document.getElementById('scoreBadge').innerText = `Score: 0`;
+    
+    renderActiveQuizSet();
+}
+
+window.onload = playIntroTypewriter;
+</script>
+
+</body>
+</html>
